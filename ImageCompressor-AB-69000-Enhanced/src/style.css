@@ -1,0 +1,39 @@
+:root{
+  --bg:#0b0f1a; --panel:#f8fbff; --text:#111729; --muted:#8aa3c2;
+  --blue:#4da3ff; --green:#39d98a; --card:#ffffff; --border:#e5ecf6;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(77,163,255,.18), transparent 60%),
+    radial-gradient(1000px 600px at 100% 20%, rgba(57,217,138,.16), transparent 60%),
+    linear-gradient(135deg,#0b0f1a 0%, #16223b 60%);
+  font-family:Inter,system-ui,Arial,sans-serif; color:var(--text);
+}
+.container{max-width:1200px;margin:0 auto;padding:28px}
+.header{color:#eaf6ff;margin:8px 0 18px}
+.header h1{margin:0 0 6px;font-size:30px;letter-spacing:.2px}
+.header p{margin:0;color:#cbd7ea}
+.panel{background:var(--panel);border-radius:18px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.controls label{display:block;font-size:13px;color:var(--muted);margin:10px 0 6px}
+.controls input,.controls select,.controls button{
+  width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--border);font-size:14px;background:#fff
+}
+.controls button.primary{background:var(--blue);color:#fff;border:0;cursor:pointer}
+.controls .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.drop{border:2px dashed #d7e3f3;border-radius:16px;padding:28px;text-align:center;background:#fff;transition:.2s}
+.drop.highlight{background:#eef6ff;border-color:var(--blue);box-shadow:0 0 0 4px rgba(77,163,255,.15)}
+.section-title{margin:16px 2px 8px;color:#3b4a66;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.card h4{margin:10px 0 8px;font-size:16px}
+.small{color:var(--muted);font-size:12px}
+.footer{color:#9fb3cd;font-size:12px;text-align:right;margin-top:10px}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#ecf5ff;color:#347bd8;font-size:12px;margin-left:6px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.compare figure{margin:0}
+.compare img{width:100%;border-radius:12px;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--border)}
+.compare figcaption{margin-top:6px;font-size:12px;color:#5a6b86;text-align:center}
